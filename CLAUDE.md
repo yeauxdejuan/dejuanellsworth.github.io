@@ -2,7 +2,7 @@
 
 Public repo, served by GitHub Pages from `main`. Two independent things live here:
 - Repo root: the personal site and old practice files. Leave them alone unless asked.
-- `ellsworth-thanksgiving-2026/`: the family Thanksgiving app (active until Nov 26, 2026).
+- `ellsworth-thanksgiving-2026/`: the family Thanksgiving app (ARCHIVED 2026-11-28, see "After the event").
 
 This repo is PUBLIC. Never commit: the family code, the event address, family names or data, exported
 rows, webhook URLs, service keys. Only the Supabase publishable key belongs in the frontend.
@@ -32,5 +32,11 @@ rows, webhook URLs, service keys. Only the Supabase publishable key belongs in t
 - Family code "looks broken" / 504s: check Supabase API health first (outage 2026-11-04 to 11-08 was a
   hung API pool; fixed by a project restart).
 
-## After the event
-- Export a private backup (not into this repo), then decide: pause the Supabase project or keep it.
+## After the event: ARCHIVED 2026-11-28
+- The live page is now one static "See you in 2027" page (no Supabase calls). The full app is at git tag
+  `thanksgiving-2026-final`; start next year's app from that tag (`git switch -c feat/thanksgiving-2027 thanksgiving-2026-final`).
+- Private backup (tables JSON, auth users, 162 photos, schema): `~/Archives/thanksgiving-2026` on the Mac mini (never in this repo).
+- Supabase project paused; GitHub workflow "Thanksgiving API health" disabled (`gh workflow enable` to restore).
+  A free project paused > 90 days cannot be restored from the dashboard: next year, plan on a new project
+  (`supabase-setup.sql` + migrations from the tag, then load data from the backup if wanted).
+- The test suite in `tests/` targets the archived app: run it on the tag, not on `main`.

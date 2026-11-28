@@ -1,5 +1,9 @@
 # Ellsworth Family Thanksgiving 2026
 
+> **Archived 2026-11-28.** The live page is a static "See you in 2027" page. This README, `migrations/`,
+> `supabase-setup.sql` and `tests/` describe the full app at git tag `thanksgiving-2026-final`; check out
+> that tag to run or rebuild it.
+
 This is an enhancement of the existing vanilla HTML/CSS/JavaScript application in `ellsworth-thanksgiving-2026/`. The personal website at the repository root is independent. No framework or production build step is required.
 
 The existing GitHub Pages deployment keeps the `/ellsworth-thanksgiving-2026/` path under its current Pages base URL.
